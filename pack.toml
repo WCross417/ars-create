@@ -1,0 +1,13 @@
+name = "ars-create"
+author = "Will C"
+version = "1.21.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "cea60b821ad675c3907f35d74faa4084bcb26566525d9de24307c9550cfa0a3c"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.248"
